@@ -41,22 +41,12 @@ copy_button=ctk.CTkButton(win,text="COPY PASSWORD",text_color="#ac2020",font=("C
 save_button=ctk.CTkButton(win,text="SAVE PASSWORD",text_color="#ac2020",font=("Consolas",18,"bold"),fg_color="#731616",hover_color="red",width=157,height=30).place(x=285,y=250)
 email_button=ctk.CTkButton(win,text="SEND TO EMAIL",text_color="#ac2020",font=("Consolas",18,"bold"),fg_color="#731616",hover_color="red",width=157,height=30).place(x=60,y=300)
 open_button=ctk.CTkButton(win,text="OPEN LIST",text_color="#ac2020",font=("Consolas",18,"bold"),fg_color="#731616",hover_color="red",width=157,height=30).place(x=285,y=300)
+settings_button=ctk.CTkButton(win,text="SETTINGS",text_color="#ac2020",font=("Consolas",10,"bold"),fg_color="#731616",hover_color="red",width=80,height=25).place(x=10,y=470)
+
 
 #displaying the generated password
 password_display=ctk. CTkTextbox(win,wrap="none",width=440,height=40,corner_radius=6,text_color="#ac2020",font=("Consolas",15,"bold"))
 password_display.place(x=30,y=200)
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
